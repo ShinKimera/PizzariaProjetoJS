@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 30px;
+}
+
+img{
+    margin: 0px;
+    padding: 0px;
+}
+
+h4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+}
+h1{
+    padding: 0px;
+    margin: 0px;
+}
