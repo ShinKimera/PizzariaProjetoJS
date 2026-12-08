@@ -80,5 +80,5 @@ function fazerpedido(){
    if(entrega){
         total += 10;
    }
-   alert("O pedido foi finalizado com sucesso!")
+   alert("O pedido foi finalizado com sucesso! O total é de " + total)
 }
